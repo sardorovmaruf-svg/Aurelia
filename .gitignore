@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Generated SQLite database (re-created on first run / via npm run seed)
+data/*.sqlite
+data/*.sqlite-journal
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment
+.env

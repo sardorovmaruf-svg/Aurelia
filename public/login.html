@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurelia · Hotel Management</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="login-page">
+
+    <div class="login-art">
+      <div class="mark">Aurelia<span class="dot">.</span></div>
+      <div class="pitch">
+        <h2 data-i18n="login.tagline">Manage the hotel in one place.</h2>
+      </div>
+      <div class="foot">Aurelia Hotel</div>
+    </div>
+
+    <div class="login-form-wrap">
+      <div class="login-box">
+        <div class="login-lang" id="lang-host"></div>
+        <div class="eyebrow" data-i18n="login.portal">Staff portal</div>
+        <h1 data-i18n="login.welcome">Welcome back</h1>
+        <p class="lead" data-i18n="login.subtitle">Sign in to continue.</p>
+
+        <div class="form-error" id="login-error"></div>
+
+        <div class="field">
+          <label for="username" data-i18n="login.username">Username</label>
+          <input id="username" type="text" autocomplete="username" placeholder="admin" autofocus />
+        </div>
+        <div class="field">
+          <label for="password" data-i18n="login.password">Password</label>
+          <input id="password" type="password" autocomplete="current-password" placeholder="••••••••" />
+        </div>
+
+        <button class="btn btn-primary" id="login-btn" data-i18n="login.signin"
+                style="width:100%;justify-content:center;margin-top:4px">Sign in</button>
+
+        <div class="creds">
+          <div class="ct" data-i18n="login.demo">Demo accounts — click to fill</div>
+          <div class="crow" data-user="admin" data-pass="admin123">
+            <span class="lbl" data-i18n="role.admin">Administrator</span>
+            <code>admin / admin123</code><span class="use">→</span>
+          </div>
+          <div class="crow" data-user="reception" data-pass="reception123">
+            <span class="lbl" data-i18n="role.receptionist">Receptionist</span>
+            <code>reception / reception123</code><span class="use">→</span>
+          </div>
+          <div class="crow" data-user="house" data-pass="house123">
+            <span class="lbl" data-i18n="role.housekeeper">Housekeeper</span>
+            <code>house / house123</code><span class="use">→</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

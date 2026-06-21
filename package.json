@@ -1,0 +1,25 @@
+{
+  "name": "aurelia-hms",
+  "version": "1.0.0",
+  "description": "Aurelia Hotel Management System (HMS) - a full stack web application for StayTech Solutions.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node src/seed.js --force"
+  },
+  "keywords": [
+    "hotel-management-system",
+    "full-stack",
+    "express",
+    "sqlite"
+  ],
+  "author": "StayTech Solutions",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "puppeteer-core": "^25.1.0",
+    "sql.js": "^1.13.0"
+  }
+}
